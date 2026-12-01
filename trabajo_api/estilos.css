@@ -4,6 +4,18 @@
     background-color: aquamarine;
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding-left: 20px;
+}
+
+.LOGO {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    object-fit: cover;
+    display: flex;
 }
 
 .cabecera__titulo{
@@ -26,10 +38,11 @@
     list-style: none;
     justify-self: center;
     display: flex;
-    gap: 2rem;
+    gap: 5rem;
 }
 
 .enlaces_links{
     color: black;
     text-decoration: none;
+    
 }
