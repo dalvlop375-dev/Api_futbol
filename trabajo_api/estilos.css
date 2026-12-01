@@ -1,13 +1,14 @@
 /*CABECERA*/
 
 .cabecera {
-    background-color: aquamarine;
+    background-color: #afedef;
     font-family: 'Courier New', Courier, monospace;
     text-align: center;
     display: flex;
     align-items: center;
     gap: 20px;
     padding-left: 20px;
+    font-size: large
 }
 
 .LOGO {
@@ -16,15 +17,6 @@
     border-radius: 50%;
     object-fit: cover;
     display: flex;
-}
-
-.cabecera__titulo{
-    display: flex;
-    justify-self: center;
-    background-color: gray;
-    padding: 0.5rem 0.5rem;
-    border-radius: 10px;
-    ;
 }
 
 .cabecera__enlace--arriba{
@@ -39,6 +31,8 @@
     justify-self: center;
     display: flex;
     gap: 5rem;
+    font-size: medium;
+    margin-left: 16rem
 }
 
 .enlaces_links{
@@ -46,3 +40,42 @@
     text-decoration: none;
     
 }
+
+.cabecera h1 {
+    margin: 0;
+    font-size: 2em;
+    gap: 20px;
+    padding-left: 20px;
+    font-size: medium
+}
+
+.bienvenida{
+    background-color: #061b35;
+    background-image: url(https://img.freepik.com/vector-premium/fondo-futbol-o-futbol-pelota-grande-colores-azul-claro_444390-17578.jpg?w=2000);
+    background-size: cover;
+    background-position: center;
+    text-align: center;
+    color: black;
+    padding: 100px 20px;
+    min-height: 400px;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.bienvenida h2 {
+    font-size: 45px;
+    margin-bottom: 0;
+    
+}
+
+.bienvenida h1 {
+    font-size: 65px;
+    color: #70ff70;
+    margin-top: 0;
+}
+
+.bienvenida p {
+    font-size: large;
+}
+
+
+
