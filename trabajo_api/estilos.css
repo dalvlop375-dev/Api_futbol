@@ -77,5 +77,30 @@
     font-size: large;
 }
 
+.equipo_favorito {
+    background-color: #e3f2fd;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
 
+.equipo_favorito h2 {
+    color: #1565c0;
+    text-align: center;
+}
 
+.equipo_favorito label {
+    display: inline-block;
+    background-color: white;
+    padding: 10px;
+    margin: 5px;
+    border-radius: 8px;
+}
+
+.equipo_favorito input {
+    margin: 10px;
+}
+
+.equipo_favorito input[type="submit"]{
+    margin-left: 46em;
+}
