@@ -49,6 +49,7 @@
     font-size: medium
 }
 
+/*PRIMERA PARTE*/
 .bienvenida{
     background-color: #061b35;
     background-image: url(https://img.freepik.com/vector-premium/fondo-futbol-o-futbol-pelota-grande-colores-azul-claro_444390-17578.jpg?w=2000);
@@ -77,6 +78,7 @@
     font-size: large;
 }
 
+/*EQUIPO FAVORITO*/
 .equipo_favorito {
     background-color: #e3f2fd;
     padding: 20px;
@@ -103,4 +105,22 @@
 
 .equipo_favorito input[type="submit"]{
     margin-left: 46em;
+}
+
+/*LIGA*/
+.liga_favorita {
+    background-color: #D1E7F5;
+    padding: 25px;
+    border-radius: 15px;
+    text-align: center;
+}
+
+.liga_favorita h2 {
+    color: #21618C;
+}
+
+.liga_favorita select {
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #21618C;
 }
