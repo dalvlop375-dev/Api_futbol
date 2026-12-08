@@ -132,11 +132,10 @@
 
 /*CONTACTO*/
 .contacto {
-    background-color: #f1f5f9;
     color: #334155;
     padding: 15px 20px;
     text-align: center;
-    margin-top: 45px;
+    margin-top: -17px;
 }
 
 .contacto h2 {
@@ -272,4 +271,44 @@ body {
 .partidos hr {
     border: 1px solid #374151;
     margin: 30px 0;
+}
+
+/*CLASIFICACION*/
+
+.clasificacion {
+    color: white;
+    padding: 20px;
+}
+
+.clasificacion h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.tabla-clasificacion {
+    background-color: #1f2937;
+    width: 80%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+.tabla-clasificacion th {
+    background-color: #374151;
+    padding: 15px;
+}
+
+.tabla-clasificacion td {
+    color: #cbd5e1;
+    padding: 12px;
+}
+
+body {
+    background-color: #111827;
+    margin: 0;
+}
+
+.final {
+    margin-top: 9em;
+    color: white;
 }
