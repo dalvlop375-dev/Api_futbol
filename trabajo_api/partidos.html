@@ -11,75 +11,109 @@
 
 <body>
 
-    <header class = "cabecera">
-        <img src="./fotos/8def1c9c-8fde-40ae-82b0-334d7102bee4.png" alt="LOGO" class = "LOGO">
+    <header class="cabecera">
+        <img src="./fotos/8def1c9c-8fde-40ae-82b0-334d7102bee4.png"
+             alt="LOGO" class="LOGO">
+
         <h1>Portal de Fútbol · Temporada 2026/2027</h1>
-    
+
         <nav aria-label="Menú principal">
             <ul class="enlaces__cabecera">
                 <li><a href="index.html" class="enlaces_links">Inicio</a></li>
-                <li><a href="catalogo.html"  class="enlaces_links">Catálogo</a></li>
-                <li><a href="partidos.html"  class="enlaces_links">Partidos</a></li>
-                <li><a href="clasificacion.html"  class="enlaces_links">Clasificación</a></li>
-                <li><a href="noticias.html"  class="enlaces_links">Noticias</a></li>
+                <li><a href="catalogo.html" class="enlaces_links">Catálogo</a></li>
+                <li><a href="partidos.html" class="enlaces_links">Partidos</a></li>
+                <li><a href="clasificacion.html" class="enlaces_links">Clasificación</a></li>
+                <li><a href="noticias.html" class="enlaces_links">Noticias</a></li>
             </ul>
         </nav>
-
     </header>
 
-     <main class="Partidos" id="contenido">
+    <main class="partidos" id="contenido">
 
         <h2>Próximos partidos</h2>
 
-        <h3>Real Madrid - Barcelona</h3>
-        <p>Fecha: 15 de noviembre de 2026.</p>
-        <p>Hora: 21:00.</p>
-        <p>Estadio: Santiago Bernabéu.</p>
+        <section class="lista-partidos">
 
-        <h3>Atlético de Madrid - Sevilla</h3>
-        <p>Fecha: 16 de noviembre de 2026.</p>
-        <p>Hora: 18:30.</p>
-        <p>Estadio: Riyadh Air Metropolitano.</p>
+            <article class="partido">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQSUvawZdL8sZsCor2Bh59-Ix7cekjF7esR77q4IIql_BEjmTPkIslFPHgK&s=10" alt="Real Madrid y Barcelona">
 
-        <h3>Real Betis - Valencia</h3>
-        <p>Fecha: 17 de noviembre de 2026.</p>
-        <p>Hora: 20:00.</p>
-        <p>Estadio: Benito Villamarín.</p>
+                <h3>Real Madrid - Barcelona</h3>
+                <p>15 de noviembre de 2026 · 21:00</p>
+                <p>Estadio: Santiago Bernabéu</p>
+            </article>
+
+            <article class="partido">
+                <img src="https://mediaverse.sevillafc.hiway.media/image/2025/10/30/6903b100/A-adir-un-t-tulo--19-.png" alt="Atlético de Madrid y Sevilla">
+
+                <h3>Atlético de Madrid - Sevilla</h3>
+                <p>16 de noviembre de 2026 · 18:30</p>
+                <p>Estadio: Riyadh Air Metropolitano</p>
+            </article>
+
+            <article class="partido">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-6nnAL4Kx_TfYUFd3_KJPwYTHwJQoGLkw5-bwUY_NUbX5mvaS6M2l-KY&s=10" alt="Real Betis y Valencia">
+
+                <h3>Real Betis - Valencia</h3>
+                <p>17 de noviembre de 2026 · 20:00</p>
+                <p>Estadio: Benito Villamarín</p>
+            </article>
+
+        </section>
 
         <hr>
 
         <h2>Resultados anteriores</h2>
 
-        <h3>Real Madrid 3 - 1 Valencia</h3>
+        <section class="resultado">
 
-        <h2>Reseña 1</h2>
-        <p>
-            El Real Madrid consiguió una victoria gracias a su
-            buen juego ofensivo y al trabajo de sus jugadores.
-        </p>
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR25DHMHrn1UoC31rljHqkfexm3pgmETefUK6nQEYDnQ2P4efdYrAxgjTok&s=10" alt="Partido Real Madrid y Valencia">
 
-        <p>Comentario escrito por Carlos el 10 de noviembre de 2026.</p>
+            <h3>Real Madrid 4 - 0 Valencia</h3>
 
-        <h3>Opiniones de los aficionados</h3>
-        <ul>
-            <li>Gran partido del equipo. - Miguel.</li>
-            <li>Una victoria muy merecida. - Laura.</li>
-        </ul>
+            <div class="reseña">
+                <h3>Reseña</h3>
 
-        <h3>Barcelona 2 - 0 Athletic Club</h3>
+                <p>
+                    El Real Madrid consiguió una victoria gracias a su
+                    buen juego ofensivo y al trabajo de sus jugadores.
+                </p>
 
-        <h2>Reseña 2</h2>
-        <p>
-            El Barcelona consiguió los tres puntos en un partido
-            muy disputado, destacando su buen control del balón.
-        </p>
+                <p>Comentario escrito por Carlos el 10 de noviembre de 2026.</p>
 
-        <p>Comentario escrito por Pablo el 11 de noviembre de 2026.</p>
+                <h4>Opiniones de los aficionados</h4>
 
-        <h3>Opiniones de los aficionados</h3>
-        <ul>
-            <li>El equipo jugó muy bien. - Sergio.</li>
-        </ul>
+                <ul>
+                    <li>·  Gran partido del equipo. - Miguel.</li>
+                    <li>·  Una victoria muy merecida. - Laura.</li>
+                </ul>
+            </div>
+
+        </section>
+
+        <section class="resultado">
+
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuZVUMmjYDDwmTdSYLhMxR2l-v2CbS0yezA6M8AU4YhcTHuBbtKcN3dXc&s=10" alt="Partido Barcelona y Athletic Club">
+
+            <h3>Barcelona 2 - 0 Athletic Club</h3>
+
+            <div class="reseña">
+                <h3>Reseña</h3>
+
+                <p>
+                    El Barcelona consiguió los tres puntos en un partido
+                    muy disputado, destacando su buen control del balón.
+                </p>
+
+                <p>Comentario escrito por Pablo el 11 de noviembre de 2026.</p>
+
+                <h4>Opiniones de los aficionados</h4>
+
+                <ul>
+                    <li>·  El equipo jugó muy bien. - Sergio.</li>
+                </ul>
+            </div>
+
+        </section>
 
     </main>
 
