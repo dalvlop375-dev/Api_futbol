@@ -312,3 +312,31 @@ body {
     margin-top: 9em;
     color: white;
 }
+
+
+/*NOTICIAS*/
+
+.noticias {
+    background-color: #111827;
+    color: white;
+    padding: 20px;
+}
+
+.noticias h2 {
+    text-align: center;
+    margin-bottom: 25px;
+}
+
+.noticias h3 {
+    background-color: #1f2937;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+.noticias p {
+    color: #cbd5e1;
+    background-color: #1f2937;
+    padding: 15px;
+    border-radius: 10px;
+    margin-bottom: 20px;
+}
