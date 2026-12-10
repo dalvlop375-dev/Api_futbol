@@ -383,4 +383,154 @@ body {
     background-color: #e2e8f0;
     color: #111827;
 }
+
+    .tabla-clasificacion th {
+    background-color: #e2e8f0;
+    color: #111827;
+}
+}
+
+
+
+
+/* MOVILES */
+
+@media (max-width: 600px) {
+
+    /* CABECERA */
+    .cabecera {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    /* MENU */
+    .enlaces__cabecera {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .enlaces_links {
+        display: block;
+        padding: 8px;
+        margin: 2px;
+        font-size: small;
+    }
+
+    /* CATALOGO Y PARTIDOS */
+    .jugadores,
+    .lista-partidos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta,
+    .partido,
+    .tabla-clasificacion {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* BIENVENIDA */
+    .bienvenida h1 {
+        font-size: 40px;
+    }
+
+    .bienvenida h2 {
+        font-size: 30px;
+    }
+
+}
+
+/* TABLETS */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    /* CATALOGO */
+    .tarjeta {
+        width: 45%;
+        box-sizing: border-box;
+    }
+
+    /* PARTIDOS */
+    .partido {
+        width: 45%;
+        box-sizing: border-box;
+    }
+
+}
+
+/* MOVILES */
+
+@media (max-width: 600px) {
+
+    /* CABECERA */
+    .cabecera {
+        flex-direction: column;
+        padding: 15px;
+        gap: 10px;
+    }
+
+    /* MENU */
+    .enlaces__cabecera {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+    }
+
+    .enlaces_links {
+        display: block;
+        padding: 8px;
+        margin: 2px;
+        font-size: small;
+    }
+
+    /* CATALOGO Y PARTIDOS */
+    .jugadores,
+    .lista-partidos {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .tarjeta,
+    .partido,
+    .tabla-clasificacion {
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    /* BIENVENIDA */
+    .bienvenida h1 {
+        font-size: 40px;
+    }
+
+    .bienvenida h2 {
+        font-size: 30px;
+    }
+
+}
+
+/* TABLETS */
+
+@media (min-width: 601px) and (max-width: 900px) {
+
+    /* CATALOGO */
+    .tarjeta {
+        width: 45%;
+        box-sizing: border-box;
+    }
+
+    /* PARTIDOS */
+    .partido {
+        width: 45%;
+        box-sizing: border-box;
+    }
+
 }
