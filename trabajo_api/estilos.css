@@ -340,3 +340,15 @@ body {
     border-radius: 10px;
     margin-bottom: 20px;
 }
+
+
+/*MODO CLARO O OSCURO SEGUN EL SISTEMA*/
+
+@media (prefers-color-scheme: light) {
+
+    body {
+        background-color: #f1f5f9;
+        color: #111827;
+    }
+
+}
