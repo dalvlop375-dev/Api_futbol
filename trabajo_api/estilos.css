@@ -358,5 +358,15 @@ body {
         color: #111827;
     }
 
+    .tarjeta,
+    .partido,
+    .resultado,
+    .noticias h3,
+    .noticias p,
+    .tabla-clasificacion {
+        background-color: white;
+        color: #111827;
+    }
+
     
 }
