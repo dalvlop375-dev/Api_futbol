@@ -368,5 +368,19 @@ body {
         color: #111827;
     }
 
-    
+    .partido p,
+    .tarjeta p,
+    .noticias p,
+    .tabla-clasificacion td {
+        color: #475569;
+    }
+
+    .clasificacion {
+        color: #111827;
+    }
+
+    .reseña {
+    background-color: #e2e8f0;
+    color: #111827;
+}
 }
