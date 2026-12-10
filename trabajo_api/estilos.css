@@ -351,4 +351,12 @@ body {
         color: #111827;
     }
 
+    .catalogo,
+    .partidos,
+    .noticias {
+        background-color: #f1f5f9;
+        color: #111827;
+    }
+
+    
 }
