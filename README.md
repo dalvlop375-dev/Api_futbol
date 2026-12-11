@@ -65,10 +65,10 @@ La tabla de clasificación se adapta al ancho disponible en móviles, reduciendo
 
 Se han realizado capturas para mostrar el diseño de la página en diferentes dispositivos y modos de visualización.
 
-- Captura de ordenador.
-- Captura de móvil.
-- Captura del modo claro.
-- Captura del modo oscuro.
+![Vista de ordenador](capturas/ordenador.jpg)
+![Vista de móvil](capturas/movil.jpg)
+![Modo claro](capturas/claro.jpg)
+-![Modo oscuro](capturas/oscuro.jpg)
 
 ## 7. Validaciones
 
@@ -86,6 +86,13 @@ Se han validado las cinco páginas del proyecto:
 
 Validador utilizado: https://validator.w3.org/
 
+
+![index](capturas/html.jpg)
+![catalogo](capturas/html1.jpg)
+![partidos](capturas/html2.jpg)
+![clasificacion](capturas/html4.jpg)
+![noticias](capturas/html3.jpg)
+
 ### CSS
 
 Se ha validado la hoja de estilos principal:
@@ -93,6 +100,8 @@ Se ha validado la hoja de estilos principal:
 - `css/styles.css`
 
 Validador utilizado: https://jigsaw.w3.org/css-validator/
+
+![css](capturas/css.jpg)
 
 ## 8. Problemas encontrados y soluciones
 
