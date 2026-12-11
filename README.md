@@ -101,7 +101,7 @@ Se ha validado la hoja de estilos principal:
 
 Validador utilizado: https://jigsaw.w3.org/css-validator/
 
-![css](capturas/css.jpg)
+![css](trabajo_api/fotos/capturas/css.jpg)
 
 ## 8. Problemas encontrados y soluciones
 
