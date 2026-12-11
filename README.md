@@ -115,6 +115,5 @@ Durante el desarrollo y las pruebas de diseño se detectaron varios problemas:
 
 ## 9. Publicación
 
-La página web está publicada mediante GitHub Pages.
+#He intentado utilizar el Github Pages pero no he sido capaz.
 
-Enlace a la web: [AÑADIR URL DE GITHUB PAGES]
