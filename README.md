@@ -68,7 +68,7 @@ Se han realizado capturas para mostrar el diseño de la página en diferentes di
 ![Vista de ordenador](trabajo_api/fotos/capturas/ordenador.jpg)
 ![Vista de móvil](trabajo_api/fotos/capturas/movil.jpg)
 ![Modo claro](trabajo_api/fotos/capturas/claro.jpg)
--![Modo oscuro](trabajo_api/fotos/capturas/oscuro.jpg)
+![Modo oscuro](trabajo_api/fotos/capturas/oscuro.jpg)
 
 ## 7. Validaciones
 
