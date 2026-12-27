@@ -1,5 +1,13 @@
-/*CABECERA*/
+/*Variables del proyecto*/
+:root {
+    --color-principal: #111827;
+    --color-secundario: #1f2937;
+    --color-texto: white;
+    --color-texto-secundario: #cbd5e1;
+    --color-fondo-claro: #f1f5f9;
+}
 
+/*CABECERA*/
 .cabecera {
     background-color: #afedef;
     font-family: 'Courier New', Courier, monospace;
@@ -160,14 +168,14 @@
 }
 
 body {
-    background-color: #f1f5f9;
+    background-color: var(--color-fondo-claro);
 }
 
 /*CATALOGO*/
 
 .catalogo {
-    background-color: #111827;
-    color: white;
+    background-color: var(--color-principal);
+    color: var(--color-texto);
     padding: 20px;
 }
 
@@ -182,7 +190,7 @@ body {
 }
 
 .tarjeta {
-    background-color: #1f2937;
+    background-color: var(--color-secundario);
     width: 30%;
     padding: 15px;
     border-radius: 10px;
@@ -195,14 +203,14 @@ body {
 }
 
 .tarjeta p {
-    color: #cbd5e1;
+    color: var(--color-texto-secundario);
 }
 
 /* PARTIDOS */
 
 .partidos {
-    background-color: #111827;
-    color: white;
+    background-color: var(--color-principal);
+    color: var(--color-texto);
     padding: 20px;
 }
 
@@ -219,7 +227,7 @@ body {
 }
 
 .partido {
-    background-color: #1f2937;
+    background-color: var(--color-secundario);
     width: 30%;
     min-width: 220px;
     padding: 15px;
@@ -235,11 +243,11 @@ body {
 }
 
 .partido p {
-    color: #cbd5e1;
+    color: var(--color-texto-secundario);
 }
 
 .resultado {
-    background-color: #1f2937;
+    background-color: var(--color-secundario);
     padding: 20px;
     margin: 20px auto;
     border-radius: 10px;
@@ -298,12 +306,12 @@ body {
 }
 
 .tabla-clasificacion td {
-    color: #cbd5e1;
+    color: var(--color-texto-secundario);
     padding: 12px;
 }
 
 body {
-    background-color: #111827;
+    background-color: var(--color-principal);
     margin: 0;
 }
 
@@ -316,8 +324,8 @@ body {
 /*NOTICIAS*/
 
 .noticias {
-    background-color: #111827;
-    color: white;
+    background-color: var(--color-principal);
+    color: var(--color-texto);
     padding: 20px;
 }
 
