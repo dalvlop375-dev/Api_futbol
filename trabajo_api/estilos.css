@@ -52,6 +52,15 @@
     background: #92efe7;
 }
 
+.enlaces_links:hover {
+    background-color: #111827;
+    color: white;
+}
+
+.enlaces_links:focus {
+    outline: 3px solid #1565c0;
+}
+
 .cabecera h1 {
     margin: 0;
     font-size: 2em;
