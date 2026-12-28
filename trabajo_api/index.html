@@ -55,7 +55,7 @@
             <h2>Elige tu equipo favorito</h2>
 
             <form class="Elige">
-                <input type="radio" id="real-madrid" name="equipo" value="Real Madrid">
+                <input type="radio" id="real-madrid" name="equipo" value="Real Madrid" required>
                 <label for="real-madrid">Real Madrid</label><br>
 
                 <input type="radio" id="barcelona" name="equipo" value="Barcelona">
@@ -84,7 +84,8 @@
             <form>
                 <label for="selector-liga">Selecciona una liga:</label>
 
-                <select name="liga" id="selector-liga">
+                <select name="liga" id="selector-liga" required>
+                    <option value=""></option>
                     <option value="laliga">LaLiga</option>
                     <option value="premier">Premier League</option>
                     <option value="bundesliga">Bundesliga</option>
